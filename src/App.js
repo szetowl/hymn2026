@@ -1,24 +1,43 @@
-import logo from './logo.svg';
-import './App.css';
+import Header from "./components/Header";
+import Main from "./components/Main";
+import Input from "./components/Input";
+
+import { GlobalPrivder } from "./context/GlobalState";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+
+import "./App.css";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="app">
+      <BrowserRouter>
+        <Routes>
+          <Route index Component={Home} />
+          <Route path="/input823" Component={InputPage} />
+        </Routes>
+      </BrowserRouter>
     </div>
+  );
+}
+
+function Home() {
+  return (
+    <GlobalPrivder>
+      <div className="app">
+        <Header />
+        <Main />
+      </div>
+    </GlobalPrivder>
+  );
+}
+
+function InputPage() {
+  return (
+    <GlobalPrivder>
+      <div>
+        <Input />
+      </div>
+    </GlobalPrivder>
   );
 }
 

@@ -1,7 +1,7 @@
 import React, { useContext } from "react";
 import "./Header.css";
 import { GlobalContext } from "../context/GlobalState";
-import QueueMusicIcon from "@mui/icons-material/QueueMusic";
+//import QueueMusicIcon from "@mui/icons-material/QueueMusic";
 
 // src/components/Header.js
 function Header() {
@@ -24,7 +24,7 @@ function Header() {
         //homePage=false ,display back home icon
         !homePage && (
           <button className="list-button" onClick={backHome}>
-            <QueueMusicIcon className="icon-style" />
+            返回目錄
           </button>
         )
       }

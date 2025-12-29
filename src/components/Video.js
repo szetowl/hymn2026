@@ -4,7 +4,7 @@ import MusicFooter from "./MusicFooter";
 
 import { GlobalContext } from "../context/GlobalState";
 
-function Video({ Name, URL }) {
+function Video({ Name, URL, Verse }) {
   const { playing, togglePlaying } = useContext(GlobalContext);
 
   const videoRef = useRef(null);
@@ -41,6 +41,7 @@ function Video({ Name, URL }) {
           controls
           controlsList="nodownload"
         />
+        <h2 className="video-title">{!Verse===""?"YouTube : ":""}{Verse}</h2>
       </div>
 
       <MusicFooter
@@ -55,3 +56,4 @@ function Video({ Name, URL }) {
 }
 
 export default Video;
+

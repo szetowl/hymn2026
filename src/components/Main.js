@@ -134,7 +134,7 @@ function Main() {
       )}
       {
         // Page to play the song video
-        !homePage && <Video Name={currentSongName} URL={currentSongURL} />
+        !homePage && <Video Name={currentSongName} Verse={currentSongVerse} URL={currentSongURL} />
       }
     </div>
   );

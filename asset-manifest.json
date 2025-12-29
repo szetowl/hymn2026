@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/hymn2026/static/css/main.4f67976b.css",
+    "main.js": "/hymn2026/static/js/main.1cad40d8.js",
+    "static/js/453.8ac789d4.chunk.js": "/hymn2026/static/js/453.8ac789d4.chunk.js",
+    "index.html": "/hymn2026/index.html",
+    "main.4f67976b.css.map": "/hymn2026/static/css/main.4f67976b.css.map",
+    "main.1cad40d8.js.map": "/hymn2026/static/js/main.1cad40d8.js.map",
+    "453.8ac789d4.chunk.js.map": "/hymn2026/static/js/453.8ac789d4.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4f67976b.css",
+    "static/js/main.1cad40d8.js"
+  ]
+}
